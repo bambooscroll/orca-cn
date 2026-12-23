@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "zh-cn",
+  "name": "简体中文（精校版）",
+  "version": "1.0.0",
+  "description": "Orca 简体中文界面语言包：基于英文原文校准并补全中文翻译，统一核心术语。",
+  "license": "LicenseRef-MITNC-1.0",
+  "author": {
+    "name": "Orca 简体中文社区"
+  },
+  "repository": "https://github.com/bambooscroll/orca-cn",
+  "homepage": "https://github.com/bambooscroll/orca-cn",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "capabilities": [],
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "zh",
+        "path": "locales/zh.json",
+        "displayName": "简体中文（精校版）"
+      }
+    ]
+  }
+}

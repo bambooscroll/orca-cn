@@ -1,0 +1,15 @@
+{
+  "name": "orca-cn",
+  "private": true,
+  "description": "Orca 简体中文语言包构建与校验工具",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "fetch": "node scripts/fetch-upstream.mjs",
+    "build": "node scripts/build-pack.mjs",
+    "check": "node scripts/build-pack.mjs --check",
+    "audit": "node scripts/audit.mjs",
+    "coverage": "node scripts/coverage.mjs --min 99",
+    "verify": "node scripts/build-pack.mjs --check && node scripts/audit.mjs && node scripts/coverage.mjs --min 99",
+    "test": "node --test"
+  }
+}
