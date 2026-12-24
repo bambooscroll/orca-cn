@@ -1,5 +1,5 @@
 {
-  "$comment": "Orca v1.4.319 允许语言包翻译的插件面板界面文案（摘自 src/shared/plugins/languages/plugin-translatable-chrome.ts）",
+  "$comment": "Orca v1.4.321 允许语言包翻译的插件面板界面文案（摘自 src/shared/plugins/languages/plugin-translatable-chrome.ts）",
   "paths": [
     "auto.components.settings.PluginAddMenu.add",
     "auto.components.settings.PluginAddMenu.sources",

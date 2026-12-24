@@ -1,19 +1,19 @@
 {
   "repository": "https://github.com/stablyai/orca.git",
-  "tag": "v1.4.319",
-  "commit": "1039097d43420466f3316995617c5ae525066317",
+  "tag": "v1.4.321",
+  "commit": "c1a350d99a4b432f682ab13b661423512e06d585",
   "files": {
     "en": {
       "path": "src/renderer/src/i18n/locales/en.json",
-      "sha256": "fab7a71a9b78349173d66c010de2bdec3d02b8fcde7dbf13ba8a247e56b6a0f0"
+      "sha256": "ec5d544bba29a0cb586dbc43091cce60801ace60e6f4edf6a83f23aa1b37c642"
     },
     "zh": {
       "path": "src/renderer/src/i18n/locales/zh.json",
-      "sha256": "9588c91a0ad858d249f26b628d9cc15e7bfa9df1bae5862cf45480a839a497da"
+      "sha256": "7cbefe332e50d805f95667c69f613df9c0035b72ceb16b81c45c6da9588b9e7d"
     },
     "protected": {
       "path": "src/shared/plugins/languages/protected-copy-keys.json",
-      "sha256": "f3a1f8110898c92b7148701a8af1627381f29b16ba0f733a4c0427397605b888"
+      "sha256": "1037e34057257ed5e9499b2661847f2f183794e4b39789c39a46a06792020d11"
     }
   }
 }
